@@ -1,0 +1,174 @@
+{
+  "projectType": "framework",
+  "projectName": "Livewire",
+  "projectDescription": "A full-stack framework for Laravel that takes the pain out of building dynamic UIs.",
+  "theme": "palm",
+  "primaryColor": "#FB70A9",
+  "lightColor": "#FB70A9",
+  "darkColor": "#E24CA6",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "installation",
+              "upgrading"
+            ]
+          },
+          {
+            "group": "Essentials",
+            "pages": [
+              "components",
+              "pages",
+              "properties",
+              "actions",
+              "forms",
+              "events",
+              "lifecycle-hooks",
+              "nesting",
+              "testing"
+            ]
+          },
+          {
+            "group": "Features",
+            "pages": [
+              "alpine",
+              "styles",
+              "navigate",
+              "islands",
+              "lazy",
+              "loading-states",
+              "validation",
+              "uploads",
+              "pagination",
+              "url",
+              "computed-properties",
+              "redirecting",
+              "downloads",
+              "teleport",
+              "polling",
+              "offline"
+            ]
+          },
+          {
+            "group": "Advanced",
+            "pages": [
+              "morph",
+              "hydration",
+              "understanding-nesting",
+              "javascript",
+              "synthesizers",
+              "troubleshooting",
+              "security",
+              "csp",
+              "packages",
+              "contribution-guide"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "HTML Directives",
+            "pages": [
+              "directives/wire-model",
+              "directives/wire-click",
+              "directives/wire-submit",
+              "directives/wire-loading",
+              "directives/wire-navigate",
+              "directives/wire-current",
+              "directives/wire-bind",
+              "directives/wire-cloak",
+              "directives/wire-dirty",
+              "directives/wire-confirm",
+              "directives/wire-transition",
+              "directives/wire-init",
+              "directives/wire-intersect",
+              "directives/wire-poll",
+              "directives/wire-offline",
+              "directives/wire-ignore",
+              "directives/wire-ref",
+              "directives/wire-replace",
+              "directives/wire-show",
+              "directives/wire-sort",
+              "directives/wire-stream",
+              "directives/wire-text"
+            ]
+          },
+          {
+            "group": "PHP Attributes",
+            "pages": [
+              "attributes/async",
+              "attributes/computed",
+              "attributes/defer",
+              "attributes/isolate",
+              "attributes/js",
+              "attributes/json",
+              "attributes/layout",
+              "attributes/lazy",
+              "attributes/locked",
+              "attributes/modelable",
+              "attributes/on",
+              "attributes/reactive",
+              "attributes/renderless",
+              "attributes/session",
+              "attributes/title",
+              "attributes/transition",
+              "attributes/url",
+              "attributes/validate"
+            ]
+          },
+          {
+            "group": "Blade Directives",
+            "pages": [
+              "blade/island",
+              "blade/placeholder",
+              "blade/persist",
+              "blade/teleport"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Component-based architecture with single-file and multi-file support",
+    "Real-time data binding with wire:model",
+    "Server-side rendering with client-side interactivity",
+    "Form validation and file uploads",
+    "Event-driven communication between components",
+    "SPA-like navigation with wire:navigate",
+    "Lazy loading and performance optimization",
+    "Seamless Alpine.js integration",
+    "Full-page components and nested components",
+    "Comprehensive testing utilities"
+  ],
+  "publicApiSurface": [
+    "Component (base class)",
+    "Livewire::component()",
+    "Livewire::test()",
+    "Route::livewire()",
+    "@livewire / <livewire:component />",
+    "wire:model",
+    "wire:click / wire:submit",
+    "wire:loading",
+    "wire:navigate",
+    "$wire (JavaScript API)",
+    "#[Computed]",
+    "#[Lazy]",
+    "#[Locked]",
+    "#[Validate]",
+    "#[Url]",
+    "#[On]",
+    "#[Layout]",
+    "#[Title]",
+    "@island / @persist / @teleport"
+  ]
+}
